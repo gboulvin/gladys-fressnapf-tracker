@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-10
+
 ### Added
 
 - First version of the Fressnapf Tracker integration: SMS login to the Fressnapf cloud, one device per tracker (battery, charging, position, flashlight, sleep mode).
@@ -24,4 +26,5 @@ the notes of the version's GitHub Release.
 
 - The template demo code (weather station, plug, light, switch, motion sensor, camera, Open-Meteo).
 
-[Unreleased]: https://github.com/gboulvin/gladys-fressnapf-tracker/commits/main
+[Unreleased]: https://github.com/gboulvin/gladys-fressnapf-tracker/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/gladys-fressnapf-tracker/releases/tag/v1.1.0
