@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 534" width="800" height="534">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e30613"/>
+      <stop offset="1" stop-color="#a30410"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="534" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2">
+    <circle cx="400" cy="230" r="120"/>
+    <circle cx="400" cy="230" r="180"/>
+    <circle cx="400" cy="230" r="240"/>
+  </g>
+  <!-- map pin -->
+  <path d="M400 70 C340 70 296 115 296 172 C296 245 400 330 400 330 C400 330 504 245 504 172 C504 115 460 70 400 70 Z" fill="#ffffff"/>
+  <!-- paw -->
+  <g fill="#e30613">
+    <ellipse cx="400" cy="200" rx="34" ry="28"/>
+    <ellipse cx="352" cy="162" rx="12" ry="16"/>
+    <ellipse cx="382" cy="140" rx="12" ry="17"/>
+    <ellipse cx="418" cy="140" rx="12" ry="17"/>
+    <ellipse cx="448" cy="162" rx="12" ry="16"/>
+  </g>
+  <text x="400" y="405" font-family="DejaVu Sans, Arial, sans-serif" font-size="68" font-weight="700" fill="#ffffff" text-anchor="middle">Fressnapf Tracker</text>
+  <text x="400" y="458" font-family="DejaVu Sans, Arial, sans-serif" font-size="28" fill="#ffffff" fill-opacity="0.9" text-anchor="middle">GPS pet trackers · location &amp; battery</text>
+  <text x="400" y="502" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" fill="#ffffff" fill-opacity="0.75" text-anchor="middle">Gladys Assistant</text>
+</svg>
