@@ -12,6 +12,16 @@ the notes of the version's GitHub Release.
 
 ### Added
 
-- First version of the Fressnapf Tracker integration, created from the Gladys JavaScript template.
+- First version of the Fressnapf Tracker integration: SMS login to the Fressnapf cloud, one device per tracker (battery, charging, position, flashlight, sleep mode).
+- Scene triggers "Tracker battery low" and "Tracker charging changed", scene actions to refresh the trackers and to switch the flashlight and the sleep mode, and the "Pet trackers" dashboard widget.
+- Manifest texts and documentation in English, French, German and Spanish.
+
+### Changed
+
+- Updated the Gladys integration SDK check: `@gladysassistant/integration-sdk` is already at its latest version (0.16.1).
+
+### Removed
+
+- The template demo code (weather station, plug, light, switch, motion sensor, camera, Open-Meteo).
 
 [Unreleased]: https://github.com/gboulvin/gladys-fressnapf-tracker/commits/main
